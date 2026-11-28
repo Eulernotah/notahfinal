@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/notah_bg"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:padding="36dp">
+
+    <!-- Lado esquerdo: Identidade visual NOTAH TV ONLINE -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingEnd="24dp">
+
+        <ImageView
+            android:layout_width="260dp"
+            android:layout_height="260dp"
+            android:contentDescription="@string/app_name"
+            android:scaleType="fitCenter"
+            android:src="@drawable/logo_notah" />
+
+    </LinearLayout>
+
+    <!-- Lado direito: Card de login (somente Usuário e Senha) -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:background="@color/notah_surface"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Acessar sua conta"
+            android:textColor="@color/notah_text_primary"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="20dp"
+            android:text="@string/login_subtitle"
+            android:textColor="@color/notah_text_secondary"
+            android:textSize="14sp" />
+
+        <EditText
+            android:id="@+id/etUsername"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_focusable_input"
+            android:focusable="true"
+            android:hint="@string/hint_username"
+            android:imeOptions="actionNext"
+            android:inputType="textNoSuggestions"
+            android:paddingHorizontal="16dp"
+            android:singleLine="true"
+            android:textColor="@color/notah_text_primary"
+            android:textColorHint="@color/notah_text_muted"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="14dp"
+            android:background="@drawable/bg_focusable_input"
+            android:focusable="true"
+            android:hint="@string/hint_password"
+            android:imeOptions="actionDone"
+            android:inputType="textPassword"
+            android:paddingHorizontal="16dp"
+            android:singleLine="true"
+            android:textColor="@color/notah_text_primary"
+            android:textColorHint="@color/notah_text_muted"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="@color/notah_error"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_focusable_button"
+            android:focusable="true"
+            android:text="@string/btn_login"
+            android:textColor="@color/notah_text_primary"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <ProgressBar
+            android:id="@+id/progressLogin"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="14dp"
+            android:indeterminateTint="@color/notah_orange"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</LinearLayout>
